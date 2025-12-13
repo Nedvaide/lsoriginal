@@ -1,0 +1,15 @@
+{
+  "name": "ls-original-api",
+  "version": "1.0.0",
+  "main": "script/connect.js",
+  "scripts": {
+    "start": "node script/connect.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "express-session": "^1.18.2"
+  }
+}
